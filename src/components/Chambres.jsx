@@ -2,7 +2,7 @@
 function Chambres({ data }) {
   return (
     <div style={{ padding: "40px" }}>
-      <h2 style={{ textAlign: "center", marginBottom: "30px" }}>Chambres</h2>
+      <h2 style={{ textAlign: "center", marginBottom: "30px", color:"rgba(237, 187, 108, 0.1)" ,color:"#ecbc8b"}}>Chambres</h2>
 
       <div style={{ display: "flex", gap: "40px",justifyContent:"center",alignItems:"center", }}>
         {data.map((item, index) => (
@@ -44,7 +44,7 @@ function Chambres({ data }) {
               <button
                 style={{
                   padding: "10px 15px",
-                  backgroundColor: "#ff7b00",
+                  backgroundColor: "#edb582",
                   color: "white",
                   border: "none",
                   borderRadius: "5px",

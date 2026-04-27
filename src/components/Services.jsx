@@ -2,14 +2,14 @@
 function Services({ info }) {
   return (
     <div style={{ padding: "40px", textAlign: "center" }}>
-      <h2 style={{ marginBottom: "30px" }}>Our Services</h2>
+      <h2 style={{ marginBottom: "30px", color:"rgba(246, 204, 137, 0.92)" }}>Our Services</h2>
 
       <div
         style={{
           display: "flex",
           flexWrap: "wrap",
           justifyContent: "center",
-          gap: "20px",
+          gap: "30px",
         }}
       >
         {info.map((item, index) => (
@@ -29,12 +29,12 @@ function Services({ info }) {
               alt={item.titel}
               style={{
                 width: "100%",
-                height: "130px",
+                height: "120px",
                 objectFit: "cover",
               }}
             />
 
-            <h4 style={{ padding: "10px" }}>{item.titel}</h4>
+            <h4 style={{ padding: "10px" }}>{item.title}</h4>
           </div>
         ))}
       </div>

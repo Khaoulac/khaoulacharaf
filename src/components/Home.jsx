@@ -12,7 +12,7 @@ function Home() {
     >
       <div>
         <img
-          src="https://images.unsplash.com/photo-1568605114967-8130f3a36994"
+          src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1a/b3/c5/47/piscina-con-vistas-a.jpg?w=900&h=500&s=1"
           alt="House"
           style={{
             width: "700px",
@@ -24,7 +24,7 @@ function Home() {
       </div>
 
       <div style={{ maxWidth: "400px" }}>
-        <h2 style={{ marginBottom: "15px" }}>Propos</h2>
+        <h2 style={{ marginBottom: "20px", color:"#f4cc9f"}}>Propos</h2>
         <p style={{ marginBottom: "10px", color: "#555" }}>
           Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
           eiusmod tempor incididunt Lorem ipsum dolor sit amet consectetur

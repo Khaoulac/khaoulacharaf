@@ -3,11 +3,11 @@ export default function Nav() {
     <>
       <nav
         style={{
-          backgroundColor: "#023e8a",
+          backgroundColor: "#f4cc9f",
           display: "flex",
           justifyContent: "space-between",
           alignItems: "center",
-          padding: "20px 50px",
+          padding: "10px 40px",
         }}
       >
         <h1 style={{ color: "white" }}>Logo</h1>
@@ -26,7 +26,7 @@ export default function Nav() {
             Contact
           </a>
         </div>
-        <a href="" style={{ color: "white", textDecoration: "none",backgroundColor:"#ff7b00",padding:"10px 30px",fontSize:"20px",fontWeight:"bold" }}>
+        <a href="" style={{ color: "white", textDecoration: "none",backgroundColor:"#eaaf78",padding:"10px 30px",fontSize:"20px",fontWeight:"bold" }}>
           Connucion
         </a>
       </nav>

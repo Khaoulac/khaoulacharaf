@@ -13,10 +13,10 @@ function Contact() {
           padding: "25px",
           borderRadius: "10px",
           backgroundColor: "#fff",
-          boxShadow: "0 4px 10px rgba(0,0,0,0.1)",
+          boxShadow: "0 4px 10px rgba(237, 187, 108, 0.1)",
         }}
       >
-        <h2 style={{ textAlign: "center", marginBottom: "20px" }}>
+        <h2 style={{ textAlign: "center", marginBottom: "20px",color:"#ecbc8b"}}>
           Contact Us
         </h2>
 
@@ -29,7 +29,7 @@ function Contact() {
               style={{
                 flex: 1,
                 padding: "12px",
-                border: "1px solid #ccc",
+                border: "1px solid rgba(237, 187, 108, 0.1)",
                 borderRadius: "5px",
               }}
             />
@@ -39,7 +39,7 @@ function Contact() {
               style={{
                 flex: 1,
                 padding: "12px",
-                border: "1px solid #ccc",
+                border: "1px solid rgba(237, 187, 108, 0.1)",
                 borderRadius: "5px",
               }}
             />
@@ -55,7 +55,7 @@ function Contact() {
               style={{
                 flex: 1,
                 padding: "12px",
-                border: "1px solid #ccc",
+                border: "1px solid rgba(237, 187, 108, 0.1)",
                 borderRadius: "5px",
               }}
             />
@@ -65,7 +65,7 @@ function Contact() {
               style={{
                 flex: 1,
                 padding: "12px",
-                border: "1px solid #ccc",
+                border: "1px solidrgba(237, 187, 108, 0.1)",
                 borderRadius: "5px",
               }}
             />
@@ -81,7 +81,7 @@ function Contact() {
               style={{
                 width: "100px",
                 padding: "12px",
-                border: "1px solid #ccc",
+                border: "1px solid rgba(245, 207, 146, 0.98)",
                 borderRadius: "5px",
               }}
             />
@@ -91,7 +91,7 @@ function Contact() {
               style={{
                 flex: 1,
                 padding: "12px",
-                border: "1px solid #ccc",
+                border: "1px solid rgba(237, 187, 108, 0.1)",
                 borderRadius: "5px",
               }}
             />
@@ -103,7 +103,7 @@ function Contact() {
           style={{
             width: "100%",
             padding: "12px",
-            backgroundColor: "#ff7b00",
+            backgroundColor: "#ecbc8b",
             color: "white",
             border: "none",
             borderRadius: "5px",
